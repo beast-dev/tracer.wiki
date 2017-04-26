@@ -1,4 +1,4 @@
-TangHuLu is a traditional Chinese snack of candied fruit normally sugar-coated hawthorns on a stick.
+[TangHuLu](https://en.wikipedia.org/wiki/Tanghulu) is a traditional Chinese snack of candied fruit normally sugar-coated hawthorns on a stick.
 
 TangHuLu chart uses a string of bubbles to visualise the joint probability between two integer random variables.
 The size of circle is proportional to the joint probability, 

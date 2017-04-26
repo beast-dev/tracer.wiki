@@ -10,8 +10,8 @@ Although Tracer can be used with programs other than BEAST, users are strongly a
 You can join the mailing list here:
 http://groups.google.com/group/beast-users
 
-The website for BEAST (and Tracer) is here:
-http://beast.bio.ed.ac.uk/
+The latest release for Tracer is here:
+https://github.com/beast-dev/tracer/releases/latest
 
 At present there is no detailed manual for this application, you will simply have to play around and see what happens. Basically you can select the trace file in the top left of the window, the individual parameter in the bottom left and the analysis appears on the right.
 

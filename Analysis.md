@@ -1,8 +1,21 @@
-* Demographic reconstruction
-* Bayesian Skyline reconstruction
-* Extended Bayesian Skyline reconstruction
-* GMRF Skyride reconstruction
-* SkyGrid reconstruction
-* Lineages through time
+## Demographic reconstruction
 
-* Conditional posterior
+This plots the distribution of demographic population sizes over time for a number of models (constant size, exponential growth & logistic growth) that are available in BEAST. This involves you selecting the traces for each parameter of the model. You should only select the model that was actually run under BEAST (e.g., if you ran an exponential growth model, you shouldn't plot the constant population size model).
+
+## Bayesian Skyline reconstruction
+
+
+
+## Extended Bayesian Skyline reconstruction
+
+
+## GMRF Skyride reconstruction
+
+
+## SkyGrid reconstruction
+
+
+## Lineages through time
+
+
+## Conditional posterior

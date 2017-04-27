@@ -1,6 +1,6 @@
 [TangHuLu](https://en.wikipedia.org/wiki/Tanghulu) is a traditional Chinese snack of candied fruit normally sugar-coated hawthorns on a stick.
 
-TangHuLu chart uses a string of bubbles to visualise the joint probability between two integer random variables.
+TangHuLu chart uses a string of bubbles to visualise the joint probability between two integer/categorical random variables.
 The size of circle is proportional to the joint probability, 
 the blue coloured circle is in the credible set of given a probability threshold default to 0.95,
 the red is in the set not in the credible set.

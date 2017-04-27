@@ -1,8 +1,8 @@
-* Demographic Reconstruction
-* Bayesian Skyline Reconstruction
-* Extended Bayesian Skyline Reconstruction
-* GMRF Skyride Reconstruction
-* SkyGrid Reconstruction
-* Lineages Through Time
+* Demographic reconstruction
+* Bayesian Skyline reconstruction
+* Extended Bayesian Skyline reconstruction
+* GMRF Skyride reconstruction
+* SkyGrid reconstruction
+* Lineages through time
 
-* Conditional Posterior
+* Conditional posterior

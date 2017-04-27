@@ -26,7 +26,7 @@ Multiple parameters can be selected by holding down the _shift_ key. This will o
 
 You can also select the "Demographic Analysis" from the [Analysis](Analysis) menu - This plots the distribution of demographic population sizes over time for a number of models (constant size, exponential growth & logistic growth) that are available in BEAST. This involves you selecting the traces for each parameter of the model. You should only select the model that was actually run under BEAST (e.g., if you ran an exponential growth model, you shouldn't plot the constant population size model).
 
-The "Analysis" menu also contains options for performing Bayesian Skyline reconstructions and for calculating Bayes Factors between runs.
+The "[Analysis](Analysis)" menu also contains options for performing Bayesian Skyline reconstructions and for calculating Bayes Factors between runs.
 
 The "Print" function in the "File" menu will print the current graph or table. The "Export Data" function can be used to export the data from the plots for use in another graphic package, and "Export Statistic Summary" exports the summary into a tab-delimited file.
 

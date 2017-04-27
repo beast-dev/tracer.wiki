@@ -28,7 +28,7 @@ There are 4 analysis tabs to choose from:
 
 Multiple parameters can be selected by holding down the _shift_ key. This will overlay the plots for the different parameters allowing comparisons to be made. You can also select multiple trace files as well to compare different runs. If multiple trace files have the same trace names then a "Combined" trace will automatically appear. This can be selected as well as the individual trace files.
 
-You can also select the following options from the [Analysis](Analysis) menu: 
+You can also perform the following analyses by selecting an option from the [Analysis](Analysis) menu: 
 
 * Demographic reconstruction
 * Bayesian Skyline reconstruction

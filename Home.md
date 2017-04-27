@@ -13,6 +13,9 @@ http://groups.google.com/group/beast-users
 The latest release for Tracer is here:
 https://github.com/beast-dev/tracer/releases/latest
 
+The website for BEAST (and Tracer) is here:
+http://beast.bio.ed.ac.uk/
+
 Besides this wiki, there are few more tutorials available for this application, such as [analysing BEAST output](http://beast.bio.ed.ac.uk/Analysing-BEAST-output). Some of [BEAST tutorials](http://beast.bio.ed.ac.uk/tutorials) also demonstrate how to use Tracer. 
 Alternatively, you can simply play around and see what happens, basically select the trace file in the top left of the window, the individual parameter in the bottom left and the analysis appears on the right.
 
@@ -32,3 +35,9 @@ The "[Analysis](Analysis)" menu also contains options for performing Bayesian Sk
 The "Print" function in the "File" menu will print the current graph or table. The "Export Data" function can be used to export the data from the plots for use in another graphic package, and "Export Statistic Summary" exports the summary into a tab-delimited file.
 
 To export the currently displayed graphic use the "Export PDF" function in the "File" menu.
+
+## Citation
+
+The recommended citation for this program is:
+
+Rambaut A, Suchard MA, Xie D & Drummond AJ (2014) Tracer v1.6, Available from http://beast.bio.ed.ac.uk/Tracer

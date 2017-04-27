@@ -8,4 +8,4 @@ The tile background is coloured if there is any circle,
 in case the very small circle wouldn't be missed out.
 The coloured background can also show the area of the credible set and non-credible set.
 
-![tanghulu chart](https://github.com/beast-dev/tracer/raw/master/examples/figures/tanghulu.png)
+[[https://github.com/beast-dev/tracer/blob/master/examples/figures/tanghulu.png |alt= tanghulu]]

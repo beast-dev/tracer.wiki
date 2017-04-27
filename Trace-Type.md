@@ -14,4 +14,4 @@ The integer trace type has the same statistical summary as the real trace type, 
 
 ### Categorical
 
-The categorical trace type has a totally different statistical summary comparing the real trace type. Its values are normally strings, for example, "A", "B", "C".
+The categorical trace type has a totally different statistical summary comparing to the real trace type. Its values are normally strings, for example, "A", "B", "C".

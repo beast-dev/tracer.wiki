@@ -38,9 +38,8 @@ You can also perform the following analyses by selecting an option from the [Ana
 * Lineages through time
 * Conditional posterior
 
-The "Print" function in the "File" menu will print the current graph or table. The "Export Data" function can be used to export the data from the plots for use in another graphic package, and "Export Statistic Summary" exports the summary into a tab-delimited file.
-
-To export the currently displayed graphic use the "Export PDF" function in the "File" menu.
+The "Reload Trace File" function in "File" menu allows you to monitoring the log during the MCMC runtime.
+The "Print" function in the "File" menu will print the current graph or table. The "Export Data" function can be used to export the data from the plots for use in another graphic package, and "Export Statistic Summary" exports the summary into a tab-delimited file. To export the currently displayed graphic use the "Export PDF" function in the "File" menu.
 
 ## Citation
 

@@ -28,6 +28,6 @@ You can also select the "Demographic Analysis" from the Analysis menu - This plo
 
 The "Analysis" menu also contains options for performing Bayesian Skyline reconstructions and for calculating Bayes Factors between runs.
 
-The "Print" function in the "File" menu will print the current graph or table and the "Export Data" function can be used to export the data from the plots for use in another graphic package.
+The "Print" function in the "File" menu will print the current graph or table. The "Export Data" function can be used to export the data from the plots for use in another graphic package, and "Export Statistic Summary" exports the summary into a tab-delimited file.
 
 To export the currently displayed graphic use the "Export PDF" function in the "File" menu.

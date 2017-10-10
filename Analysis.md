@@ -4,7 +4,7 @@ This plots the distribution of demographic population sizes over time for a numb
 
 ## Bayesian Skyline reconstruction
 
-A Bayesian Skyline tutorial is available from [BEAST tutorials](http://beast.bio.ed.ac.uk/Tutorials).
+A Bayesian Skyline tutorial is available from [BEAST tutorials](http://beast.community).
 
 ## Extended Bayesian Skyline reconstruction
 

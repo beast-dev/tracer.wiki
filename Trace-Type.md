@@ -6,7 +6,7 @@ Tracer can handle 3 trace types (data types):
 
 These three types can be automatically assigned when the log file is imported. But they can also be changed later. The rule to determine integer type is that there is no decimal point in the number. If the value is not the number, then the type is categorical.
 
-[[https://github.com/beast-dev/tracer/blob/master/examples/figures/tracetype.png |alt= tracetype]]
+[[https://github.com/beast-dev/tracer/blob/master/manuscript/figures/tracetype.png |alt= tracetype]]
 
 ### Integer
 
